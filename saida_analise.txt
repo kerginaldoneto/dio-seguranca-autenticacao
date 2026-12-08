@@ -1,0 +1,5 @@
+Eventos: 15 | Falhas: 14 | Sucessos: 1
+2026-01-15 12:00 UTC | FTP | 192.0.2.10 | Falhas concentradas: 5 para ftp_lab
+2026-01-15 12:05 UTC | Web | 192.0.2.20 | Falhas concentradas: 5 para web_lab
+2026-01-15 12:10 UTC | SMB | 192.0.2.30 | Falhas distribuídas: 4 contas distintas
+Alertas: 3
